@@ -92,6 +92,4 @@ Activa el proveedor de correo y contraseña en Firebase Authentication y configu
 - Incorporar compras dentro de la aplicación para la suscripción Pro.
 - Ampliar las pruebas unitarias y de interfaz.
 
-## Licencia
 
-No se ha definido una licencia para este repositorio. Consulta al autor antes de reutilizar o distribuir el código.
