@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "230747574250",
+    "project_id": "presucompra-9f4dc",
+    "storage_bucket": "presucompra-9f4dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230747574250:android:3eb0b000727ac8ee0c2c93",
+        "android_client_info": {
+          "package_name": "com.example.presucompra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "230747574250-jtt20ujhdoii67g1uia8gut0dj38i8ku.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk5IX4BMz224-KzZ2TwCyWUY2urQnGlZ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "230747574250-jtt20ujhdoii67g1uia8gut0dj38i8ku.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
